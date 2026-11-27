@@ -423,7 +423,7 @@ aside ul li:hover {
   color:#0d0b18;
 }
 
-/* ---------- GALAXY THEME ---------- */
+/* GALAXY THEME */
 
 :root {
   --dusk: #4b3f8f;
@@ -849,7 +849,7 @@ body > header {
   box-shadow: 0 0 22px rgba(212, 165, 232, 0.3);
 }
 
-/* The page's own div rule puts title and text side by side. Stack them. */
+
 .product-text {
   display: flex;
   flex-direction: column;
@@ -1013,7 +1013,6 @@ table.center tbody tr:hover td {
   box-shadow: 0 0 26px rgba(245, 198, 224, 0.6);
 }
 
-/* ---------- Phones: stack image above text ---------- */
 @media (max-width: 640px) {
   .product-box {
     flex-direction: column;
@@ -1044,7 +1043,6 @@ table.center tbody tr:hover td {
   }
 }
 
-/* ---------- Header on phones: title on top, nav below ---------- */
 @media (max-width: 640px) {
   .site-header {
     flex-direction: column;
@@ -1062,5 +1060,237 @@ table.center tbody tr:hover td {
     justify-content: center;
     gap: 1rem;
     margin-top: 0.25rem;
+  }
+}
+
+/* CONTACT STYLE */
+
+article:has(> h2 > p) {
+  display: grid;
+  grid-template-columns: minmax(0, 422px) 1fr;
+  gap: 2rem;
+  align-items: center;
+  max-width: 900px;
+  margin: 2rem auto 2.5rem;
+  padding: 0 1rem;
+}
+
+article:has(> h2 > p) > main {
+  grid-area: auto;
+  max-width: none;
+  margin: 0;
+  padding: 0;
+}
+
+article:has(> h2 > p) main img {
+  display: block;
+  width: 100%;
+  max-width: 422px;
+  height: auto;
+  border-radius: 14px;
+  border: 1px solid var(--brand);
+  box-shadow: 0 0 24px rgba(210, 133, 201, 0.89);
+}
+
+article:has(> h2 > p) > h2 {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+  margin: 0;
+  padding: 1.75rem;
+  font-weight: normal;
+  text-align: left;
+  background: var(--card-bg);
+  border: 1px solid var(--brand);
+  border-left: 4px solid var(--brand);
+  border-radius: 12px;
+  box-shadow: 0 0 18px rgba(210, 133, 201, 0.89);
+}
+
+article:has(> h2 > p) > h2 > p {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  margin: 0;
+  padding: 0.75rem 1rem;
+  line-height: 1.5;
+  text-align: left !important;
+  overflow-wrap: anywhere;
+  text-shadow: none;
+  background: rgba(10, 11, 16, 0.6);
+  border: 1px solid rgba(255, 75, 234, 0.89);
+  border-radius: 8px;
+}
+
+article:has(> h2 > p) > h2 > p::before {
+  flex-shrink: 0;
+  color: var(--neon-red);
+  text-shadow: 0 0 8px var(--neon-red);
+}
+
+article:has(> h2 > p) > h2 > p:nth-child(2)::before { content: "\2709\FE0E"; }
+article:has(> h2 > p) > h2 > p:nth-child(3)::before { content: "\260E\FE0E"; }
+article:has(> h2 > p) > h2 > p:nth-child(4)::before { content: "\2302\FE0E"; }
+
+article:has(> h2 > p) > h2 > p:first-child {
+  display: block;
+  padding: 0 0 0.25rem;
+  background: none;
+  border: none;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  text-shadow: 0 0 8px var(--border-glow);
+}
+
+article:has(> h2 > p) > h2 > p:first-child::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 3px;
+  margin-top: 0.6rem;
+  background: var(--neon-red);
+  box-shadow: 0 0 10px var(--neon-red);
+}
+
+form#demo {
+  display: block !important;
+  width: min(680px, 92%) !important;
+  max-width: none !important;
+  margin: 0 auto 3rem !important;
+}
+
+#demo fieldset {
+  display: grid !important;
+  grid-template-columns: 1fr;
+  gap: 1.25rem 1.5rem !important;
+  align-items: start !important;
+  padding: 2rem !important;
+  border-radius: 14px;
+}
+
+#demo legend {
+  font-size: 1rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+#demo fieldset p,
+#demo fieldset .form-group,
+#demo fieldset .button-container {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: stretch !important;
+  gap: 0.4rem;
+  width: 100% !important;
+  margin: 0 !important;
+  text-align: left;
+}
+
+#demo fieldset p br {
+  display: none;
+}
+
+#demo fieldset label {
+  display: block !important;
+  width: 100% !important;
+  margin: 0 !important;
+  color: #79c1f9ed;
+  font-size: 0.8rem;
+  font-weight: bold;
+  letter-spacing: 0.12em;
+  text-align: left;
+  text-transform: uppercase;
+}
+
+#demo input[type="text"],
+#demo input[type="email"],
+#demo select,
+#demo textarea {
+  width: 100% !important;
+  max-width: none !important;
+  margin: 0 !important;
+  padding: 0.65rem 0.8rem;
+  color: var(--light-bg);
+  font: inherit;
+  text-align: left !important;
+  background: var(--dark-ink);
+  border: 1px solid rgba(219, 151, 248, 0.6);
+  border-radius: 6px;
+}
+
+#demo textarea {
+  min-height: 140px;
+  resize: vertical;
+}
+
+#demo input:focus,
+#demo select:focus,
+#demo textarea:focus {
+  outline: none;
+  border-color: var(--neon-red);
+  box-shadow: 0 0 12px rgba(219, 151, 248, 0.6);
+}
+
+#demo .form-divider {
+  margin: 0.25rem 0;
+}
+
+#demo button[type="submit"] {
+  display: block;
+  width: 100%;
+  margin: 0.25rem 0 0;
+  padding: 0.9rem 1.5rem;
+  color: #ffffff;
+  font-weight: bold;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  background: linear-gradient(135deg, #241566, #101574);
+  border: 1px solid var(--border-glow);
+  border-radius: 999px;
+  box-shadow: 0 0 18px rgba(219, 151, 248, 0.55);
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+#demo button[type="submit"]:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 0 28px rgba(219, 151, 248, 0.85);
+}
+
+@media (min-width: 641px) {
+  #demo fieldset {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  #demo fieldset > hr,
+  #demo fieldset > .form-group,
+  #demo fieldset > p:nth-of-type(3),
+  #demo fieldset > .button-container {
+    grid-column: 1 / -1;
+  }
+}
+
+/* Phone */
+@media (max-width: 720px) {
+  article:has(> h2 > p) {
+    grid-template-columns: 1fr;
+  }
+
+  article:has(> h2 > p) > main {
+    justify-self: center;
+    width: 100%;
+    max-width: 422px;
+  }
+}
+
+@media (max-width: 640px) {
+  #demo fieldset {
+    padding: 1.25rem !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #demo button[type="submit"] {
+    transition: none;
   }
 }
