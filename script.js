@@ -48,7 +48,7 @@ document.getElementById("copyRight").textContent = `© ${currentYear} ${shopName
 document.getElementById("total-items").textContent = totalItems;
 document.getElementById("avg-rating").textContent = averageRating;
 document.getElementById("stock-status").textContent = "In Stock";
-document.getElementById("order-total").textContent = "P0";
+document.getElementById("order-total").textContent = "₱0";
 document.getElementById("shop-status").textContent = "Open";
 
 console.log("Shop Name:", shopName);
