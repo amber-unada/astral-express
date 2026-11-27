@@ -1043,3 +1043,24 @@ table.center tbody tr:hover td {
     transition: none;
   }
 }
+
+/* ---------- Header on phones: title on top, nav below ---------- */
+@media (max-width: 640px) {
+  .site-header {
+    flex-direction: column;
+    gap: 0.25rem;
+    padding: 1rem;
+  }
+
+  .site-header h1 {
+    font-size: 2rem;
+    text-align: center;
+  }
+
+  .site-header nav ul {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+    margin-top: 0.25rem;
+  }
+}
